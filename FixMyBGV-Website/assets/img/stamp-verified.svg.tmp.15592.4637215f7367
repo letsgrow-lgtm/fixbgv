@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" role="img" aria-hidden="true">
+  <circle cx="60" cy="60" r="57" stroke="#1E4FE0" stroke-width="2" stroke-dasharray="3 5"/>
+  <circle cx="60" cy="60" r="46" stroke="#0B1B3D" stroke-width="1.5"/>
+  <path id="stampTextPath" d="M60,14 A46,46 0 0 1 106,60" fill="none"/>
+  <path d="M40 61l12 12 28-28" stroke="#1E4FE0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text font-family="Inter, sans-serif" font-size="8.2" font-weight="700" letter-spacing="2" fill="#0B1B3D">
+    <textPath href="#stampTextPath" startOffset="2">CASE REVIEWED</textPath>
+  </text>
+  <path id="stampTextPath2" d="M14,60 A46,46 0 0 1 60,106" fill="none"/>
+  <text font-family="Inter, sans-serif" font-size="8.2" font-weight="700" letter-spacing="2" fill="#0B1B3D">
+    <textPath href="#stampTextPath2" startOffset="2">FIX MY BGV</textPath>
+  </text>
+</svg>
